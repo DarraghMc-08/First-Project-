@@ -1,1 +1,5 @@
-
+p=4
+if 2<=p<=8 : 
+    is_operationa=True
+else:
+    is_operationa=False

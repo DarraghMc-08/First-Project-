@@ -1,3 +1,3 @@
-#define function
-def move(pos, dx, dy):
-    return (pos[0] + dx, pos[1] + dy)
+import math
+result = math.sin(math.radians(30))
+print(f"Result: {result}")
